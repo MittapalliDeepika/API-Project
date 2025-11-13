@@ -1,0 +1,3290 @@
+[
+  {
+    "id": "INC-20251110-045337",
+    "created_at": "2025-11-10T04:53:37.412471+00:00",
+    "severity": "P1",
+    "services_affected": [
+      "unknown"
+    ],
+    "summary": "Alert from Service Bus",
+    "correlation_ids": [],
+    "correlated_logs": [
+      {
+        "id": "INC-20251110-044853-cfcca5",
+        "created_at": "2025-11-10T04:48:53.519692+00:00",
+        "severity": "P1",
+        "services_affected": [
+          "payments-api"
+        ],
+        "summary": "Database timeout executing query SELECT ...",
+        "correlation_ids": [
+          "dc76cee7-60a6-4513-980a-77395a7983f0"
+        ],
+        "correlated_logs": [
+          {
+            "timestamp": "2025-11-10T04:48:53.519692+00:00",
+            "service": "payments-api",
+            "message": "Database timeout executing query SELECT ...",
+            "region": "eastus",
+            "latency_ms": null,
+            "tags": {}
+          }
+        ],
+        "root_cause_hints": [
+          {
+            "hint": "Probable DB/network timeout",
+            "confidence": 0.7
+          }
+        ],
+        "remediation_suggestions": [
+          {
+            "action": "scale-db-readreplica",
+            "automatic": false
+          },
+          {
+            "action": "increase-connection-pool",
+            "automatic": false
+          }
+        ],
+        "status": "open",
+        "remediation_runs": []
+      }
+    ],
+    "root_cause_hints": [
+      {
+        "hint": "Function processed alert",
+        "confidence": 0.3
+      }
+    ],
+    "remediation_suggestions": [
+      {
+        "action": "restart-service",
+        "automatic": true
+      }
+    ],
+    "status": "open",
+    "remediation_runs": []
+  },
+  {
+    "id": "INC-20251110-045359",
+    "created_at": "2025-11-10T04:53:59.525109+00:00",
+    "severity": "P3",
+    "services_affected": [
+      "unknown"
+    ],
+    "summary": "Alert from Service Bus",
+    "correlation_ids": [],
+    "correlated_logs": [
+      {
+        "id": "INC-20251110-045355-aa605b",
+        "created_at": "2025-11-10T04:53:55.155161+00:00",
+        "severity": "P3",
+        "services_affected": [
+          "orders-api"
+        ],
+        "summary": "CPU threshold exceeded on node",
+        "correlation_ids": [
+          "dd567eb9-8f6a-46e7-9cd5-cabd45fa090b"
+        ],
+        "correlated_logs": [
+          {
+            "timestamp": "2025-11-10T04:53:55.155161+00:00",
+            "service": "orders-api",
+            "message": "CPU threshold exceeded on node",
+            "region": "eastus2",
+            "latency_ms": null,
+            "tags": {}
+          }
+        ],
+        "root_cause_hints": [
+          {
+            "hint": "High CPU on dependent service",
+            "confidence": 0.6
+          }
+        ],
+        "remediation_suggestions": [
+          {
+            "action": "scale-out-service",
+            "automatic": true
+          }
+        ],
+        "status": "open",
+        "remediation_runs": []
+      }
+    ],
+    "root_cause_hints": [
+      {
+        "hint": "Function processed alert",
+        "confidence": 0.3
+      }
+    ],
+    "remediation_suggestions": [
+      {
+        "action": "restart-service",
+        "automatic": true
+      }
+    ],
+    "status": "open",
+    "remediation_runs": []
+  },
+  {
+    "id": "INC-20251110-045403",
+    "created_at": "2025-11-10T04:54:03.734742+00:00",
+    "severity": "P1",
+    "services_affected": [
+      "unknown"
+    ],
+    "summary": "Alert from Service Bus",
+    "correlation_ids": [],
+    "correlated_logs": [
+      {
+        "id": "INC-20251110-045400-08b6a5",
+        "created_at": "2025-11-10T04:54:00.607074+00:00",
+        "severity": "P1",
+        "services_affected": [
+          "payments-api"
+        ],
+        "summary": "Database timeout executing query SELECT ...",
+        "correlation_ids": [
+          "4ef86ee2-8541-4194-9495-a58c093b311a"
+        ],
+        "correlated_logs": [
+          {
+            "timestamp": "2025-11-10T04:54:00.607074+00:00",
+            "service": "payments-api",
+            "message": "Database timeout executing query SELECT ...",
+            "region": "eastus",
+            "latency_ms": null,
+            "tags": {}
+          }
+        ],
+        "root_cause_hints": [
+          {
+            "hint": "Probable DB/network timeout",
+            "confidence": 0.7
+          }
+        ],
+        "remediation_suggestions": [
+          {
+            "action": "scale-db-readreplica",
+            "automatic": false
+          },
+          {
+            "action": "increase-connection-pool",
+            "automatic": false
+          }
+        ],
+        "status": "open",
+        "remediation_runs": []
+      }
+    ],
+    "root_cause_hints": [
+      {
+        "hint": "Function processed alert",
+        "confidence": 0.3
+      }
+    ],
+    "remediation_suggestions": [
+      {
+        "action": "restart-service",
+        "automatic": true
+      }
+    ],
+    "status": "open",
+    "remediation_runs": []
+  },
+  {
+    "id": "INC-20251110-045408",
+    "created_at": "2025-11-10T04:54:08.060289+00:00",
+    "severity": "P2",
+    "services_affected": [
+      "unknown"
+    ],
+    "summary": "Alert from Service Bus",
+    "correlation_ids": [],
+    "correlated_logs": [
+      {
+        "id": "INC-20251110-045404-bd216e",
+        "created_at": "2025-11-10T04:54:04.887603+00:00",
+        "severity": "P2",
+        "services_affected": [
+          "auth-service"
+        ],
+        "summary": "Authentication token validation failed",
+        "correlation_ids": [
+          "b00fff3a-dd9d-4138-84fd-012ccf208ed8"
+        ],
+        "correlated_logs": [
+          {
+            "timestamp": "2025-11-10T04:54:04.887603+00:00",
+            "service": "auth-service",
+            "message": "Authentication token validation failed",
+            "region": "westus",
+            "latency_ms": null,
+            "tags": {}
+          }
+        ],
+        "root_cause_hints": [
+          {
+            "hint": "Auth token validation failures",
+            "confidence": 0.55
+          }
+        ],
+        "remediation_suggestions": [
+          {
+            "action": "rotate-client-secrets",
+            "automatic": false
+          }
+        ],
+        "status": "open",
+        "remediation_runs": []
+      }
+    ],
+    "root_cause_hints": [
+      {
+        "hint": "Function processed alert",
+        "confidence": 0.3
+      }
+    ],
+    "remediation_suggestions": [
+      {
+        "action": "restart-service",
+        "automatic": true
+      }
+    ],
+    "status": "open",
+    "remediation_runs": []
+  },
+  {
+    "id": "INC-20251110-045414",
+    "created_at": "2025-11-10T04:54:14.950114+00:00",
+    "severity": "P1",
+    "services_affected": [
+      "unknown"
+    ],
+    "summary": "Alert from Service Bus",
+    "correlation_ids": [],
+    "correlated_logs": [
+      {
+        "id": "INC-20251110-045411-96b611",
+        "created_at": "2025-11-10T04:54:11.660770+00:00",
+        "severity": "P1",
+        "services_affected": [
+          "payments-api"
+        ],
+        "summary": "Database timeout executing query SELECT ...",
+        "correlation_ids": [
+          "8921cea3-fa90-4dbe-b47e-ec602d8f80b6"
+        ],
+        "correlated_logs": [
+          {
+            "timestamp": "2025-11-10T04:54:11.660770+00:00",
+            "service": "payments-api",
+            "message": "Database timeout executing query SELECT ...",
+            "region": "eastus",
+            "latency_ms": null,
+            "tags": {}
+          }
+        ],
+        "root_cause_hints": [
+          {
+            "hint": "Probable DB/network timeout",
+            "confidence": 0.7
+          }
+        ],
+        "remediation_suggestions": [
+          {
+            "action": "scale-db-readreplica",
+            "automatic": false
+          },
+          {
+            "action": "increase-connection-pool",
+            "automatic": false
+          }
+        ],
+        "status": "open",
+        "remediation_runs": []
+      }
+    ],
+    "root_cause_hints": [
+      {
+        "hint": "Function processed alert",
+        "confidence": 0.3
+      }
+    ],
+    "remediation_suggestions": [
+      {
+        "action": "restart-service",
+        "automatic": true
+      }
+    ],
+    "status": "open",
+    "remediation_runs": []
+  },
+  {
+    "id": "INC-20251110-045419",
+    "created_at": "2025-11-10T04:54:19.251303+00:00",
+    "severity": "P2",
+    "services_affected": [
+      "unknown"
+    ],
+    "summary": "Alert from Service Bus",
+    "correlation_ids": [],
+    "correlated_logs": [
+      {
+        "id": "INC-20251110-045416-3acb8a",
+        "created_at": "2025-11-10T04:54:16.086981+00:00",
+        "severity": "P2",
+        "services_affected": [
+          "auth-service"
+        ],
+        "summary": "Authentication token validation failed",
+        "correlation_ids": [
+          "b7c1ab63-998e-4eac-80ee-94ddca412a76"
+        ],
+        "correlated_logs": [
+          {
+            "timestamp": "2025-11-10T04:54:16.086981+00:00",
+            "service": "auth-service",
+            "message": "Authentication token validation failed",
+            "region": "westus",
+            "latency_ms": null,
+            "tags": {}
+          }
+        ],
+        "root_cause_hints": [
+          {
+            "hint": "Auth token validation failures",
+            "confidence": 0.55
+          }
+        ],
+        "remediation_suggestions": [
+          {
+            "action": "rotate-client-secrets",
+            "automatic": false
+          }
+        ],
+        "status": "open",
+        "remediation_runs": []
+      }
+    ],
+    "root_cause_hints": [
+      {
+        "hint": "Function processed alert",
+        "confidence": 0.3
+      }
+    ],
+    "remediation_suggestions": [
+      {
+        "action": "restart-service",
+        "automatic": true
+      }
+    ],
+    "status": "open",
+    "remediation_runs": []
+  },
+  {
+    "id": "INC-20251110-045423",
+    "created_at": "2025-11-10T04:54:23.659612+00:00",
+    "severity": "P3",
+    "services_affected": [
+      "unknown"
+    ],
+    "summary": "Alert from Service Bus",
+    "correlation_ids": [],
+    "correlated_logs": [
+      {
+        "id": "INC-20251110-045420-3cb0d9",
+        "created_at": "2025-11-10T04:54:20.401159+00:00",
+        "severity": "P3",
+        "services_affected": [
+          "orders-api"
+        ],
+        "summary": "CPU threshold exceeded on node",
+        "correlation_ids": [
+          "dbad7685-6d2b-4239-ad1d-539d30828cf9"
+        ],
+        "correlated_logs": [
+          {
+            "timestamp": "2025-11-10T04:54:20.401159+00:00",
+            "service": "orders-api",
+            "message": "CPU threshold exceeded on node",
+            "region": "eastus2",
+            "latency_ms": null,
+            "tags": {}
+          }
+        ],
+        "root_cause_hints": [
+          {
+            "hint": "High CPU on dependent service",
+            "confidence": 0.6
+          }
+        ],
+        "remediation_suggestions": [
+          {
+            "action": "scale-out-service",
+            "automatic": true
+          }
+        ],
+        "status": "open",
+        "remediation_runs": []
+      }
+    ],
+    "root_cause_hints": [
+      {
+        "hint": "Function processed alert",
+        "confidence": 0.3
+      }
+    ],
+    "remediation_suggestions": [
+      {
+        "action": "restart-service",
+        "automatic": true
+      }
+    ],
+    "status": "open",
+    "remediation_runs": []
+  },
+  {
+    "id": "INC-20251110-045439",
+    "created_at": "2025-11-10T04:54:39.027199+00:00",
+    "severity": "P2",
+    "services_affected": [
+      "unknown"
+    ],
+    "summary": "Alert from Service Bus",
+    "correlation_ids": [],
+    "correlated_logs": [
+      {
+        "id": "INC-20251110-045435-abe8c9",
+        "created_at": "2025-11-10T04:54:35.868011+00:00",
+        "severity": "P2",
+        "services_affected": [
+          "auth-service"
+        ],
+        "summary": "Authentication token validation failed",
+        "correlation_ids": [
+          "7eafbe6f-4132-4ba2-a17e-b94ca3e8b6e7"
+        ],
+        "correlated_logs": [
+          {
+            "timestamp": "2025-11-10T04:54:35.868011+00:00",
+            "service": "auth-service",
+            "message": "Authentication token validation failed",
+            "region": "westus",
+            "latency_ms": null,
+            "tags": {}
+          }
+        ],
+        "root_cause_hints": [
+          {
+            "hint": "Auth token validation failures",
+            "confidence": 0.55
+          }
+        ],
+        "remediation_suggestions": [
+          {
+            "action": "rotate-client-secrets",
+            "automatic": false
+          }
+        ],
+        "status": "open",
+        "remediation_runs": []
+      }
+    ],
+    "root_cause_hints": [
+      {
+        "hint": "Function processed alert",
+        "confidence": 0.3
+      }
+    ],
+    "remediation_suggestions": [
+      {
+        "action": "restart-service",
+        "automatic": true
+      }
+    ],
+    "status": "open",
+    "remediation_runs": []
+  },
+  {
+    "id": "INC-20251110-045443",
+    "created_at": "2025-11-10T04:54:43.356678+00:00",
+    "severity": "P1",
+    "services_affected": [
+      "unknown"
+    ],
+    "summary": "Alert from Service Bus",
+    "correlation_ids": [],
+    "correlated_logs": [
+      {
+        "id": "INC-20251110-045440-47786f",
+        "created_at": "2025-11-10T04:54:40.193640+00:00",
+        "severity": "P1",
+        "services_affected": [
+          "payments-api"
+        ],
+        "summary": "Database timeout executing query SELECT ...",
+        "correlation_ids": [
+          "7a8a467a-d4ab-4b09-ad23-bf1d1251751d"
+        ],
+        "correlated_logs": [
+          {
+            "timestamp": "2025-11-10T04:54:40.193640+00:00",
+            "service": "payments-api",
+            "message": "Database timeout executing query SELECT ...",
+            "region": "eastus",
+            "latency_ms": null,
+            "tags": {}
+          }
+        ],
+        "root_cause_hints": [
+          {
+            "hint": "Probable DB/network timeout",
+            "confidence": 0.7
+          }
+        ],
+        "remediation_suggestions": [
+          {
+            "action": "scale-db-readreplica",
+            "automatic": false
+          },
+          {
+            "action": "increase-connection-pool",
+            "automatic": false
+          }
+        ],
+        "status": "open",
+        "remediation_runs": []
+      }
+    ],
+    "root_cause_hints": [
+      {
+        "hint": "Function processed alert",
+        "confidence": 0.3
+      }
+    ],
+    "remediation_suggestions": [
+      {
+        "action": "restart-service",
+        "automatic": true
+      }
+    ],
+    "status": "open",
+    "remediation_runs": []
+  },
+  {
+    "id": "INC-20251110-045447",
+    "created_at": "2025-11-10T04:54:47.726153+00:00",
+    "severity": "P3",
+    "services_affected": [
+      "unknown"
+    ],
+    "summary": "Alert from Service Bus",
+    "correlation_ids": [],
+    "correlated_logs": [
+      {
+        "id": "INC-20251110-045444-5b60fc",
+        "created_at": "2025-11-10T04:54:44.519257+00:00",
+        "severity": "P3",
+        "services_affected": [
+          "orders-api"
+        ],
+        "summary": "CPU threshold exceeded on node",
+        "correlation_ids": [
+          "cae7bcbb-005f-4f0d-bd09-392eacb2f567"
+        ],
+        "correlated_logs": [
+          {
+            "timestamp": "2025-11-10T04:54:44.519257+00:00",
+            "service": "orders-api",
+            "message": "CPU threshold exceeded on node",
+            "region": "eastus2",
+            "latency_ms": null,
+            "tags": {}
+          }
+        ],
+        "root_cause_hints": [
+          {
+            "hint": "High CPU on dependent service",
+            "confidence": 0.6
+          }
+        ],
+        "remediation_suggestions": [
+          {
+            "action": "scale-out-service",
+            "automatic": true
+          }
+        ],
+        "status": "open",
+        "remediation_runs": []
+      }
+    ],
+    "root_cause_hints": [
+      {
+        "hint": "Function processed alert",
+        "confidence": 0.3
+      }
+    ],
+    "remediation_suggestions": [
+      {
+        "action": "restart-service",
+        "automatic": true
+      }
+    ],
+    "status": "open",
+    "remediation_runs": []
+  },
+  {
+    "id": "INC-20251110-045454",
+    "created_at": "2025-11-10T04:54:54.303254+00:00",
+    "severity": "P3",
+    "services_affected": [
+      "unknown"
+    ],
+    "summary": "Alert from Service Bus",
+    "correlation_ids": [],
+    "correlated_logs": [
+      {
+        "id": "INC-20251110-045451-412edb",
+        "created_at": "2025-11-10T04:54:51.031731+00:00",
+        "severity": "P3",
+        "services_affected": [
+          "orders-api"
+        ],
+        "summary": "CPU threshold exceeded on node",
+        "correlation_ids": [
+          "b445123d-ca66-4aab-9984-8f1a311cd584"
+        ],
+        "correlated_logs": [
+          {
+            "timestamp": "2025-11-10T04:54:51.031731+00:00",
+            "service": "orders-api",
+            "message": "CPU threshold exceeded on node",
+            "region": "eastus2",
+            "latency_ms": null,
+            "tags": {}
+          }
+        ],
+        "root_cause_hints": [
+          {
+            "hint": "High CPU on dependent service",
+            "confidence": 0.6
+          }
+        ],
+        "remediation_suggestions": [
+          {
+            "action": "scale-out-service",
+            "automatic": true
+          }
+        ],
+        "status": "open",
+        "remediation_runs": []
+      }
+    ],
+    "root_cause_hints": [
+      {
+        "hint": "Function processed alert",
+        "confidence": 0.3
+      }
+    ],
+    "remediation_suggestions": [
+      {
+        "action": "restart-service",
+        "automatic": true
+      }
+    ],
+    "status": "open",
+    "remediation_runs": []
+  },
+  {
+    "id": "INC-20251110-045458",
+    "created_at": "2025-11-10T04:54:58.808436+00:00",
+    "severity": "P1",
+    "services_affected": [
+      "unknown"
+    ],
+    "summary": "Alert from Service Bus",
+    "correlation_ids": [],
+    "correlated_logs": [
+      {
+        "id": "INC-20251110-045455-0e5e1c",
+        "created_at": "2025-11-10T04:54:55.418023+00:00",
+        "severity": "P1",
+        "services_affected": [
+          "payments-api"
+        ],
+        "summary": "Database timeout executing query SELECT ...",
+        "correlation_ids": [
+          "96723b72-1bd9-44e3-b749-5acba299b38c"
+        ],
+        "correlated_logs": [
+          {
+            "timestamp": "2025-11-10T04:54:55.418023+00:00",
+            "service": "payments-api",
+            "message": "Database timeout executing query SELECT ...",
+            "region": "eastus",
+            "latency_ms": null,
+            "tags": {}
+          }
+        ],
+        "root_cause_hints": [
+          {
+            "hint": "Probable DB/network timeout",
+            "confidence": 0.7
+          }
+        ],
+        "remediation_suggestions": [
+          {
+            "action": "scale-db-readreplica",
+            "automatic": false
+          },
+          {
+            "action": "increase-connection-pool",
+            "automatic": false
+          }
+        ],
+        "status": "open",
+        "remediation_runs": []
+      }
+    ],
+    "root_cause_hints": [
+      {
+        "hint": "Function processed alert",
+        "confidence": 0.3
+      }
+    ],
+    "remediation_suggestions": [
+      {
+        "action": "restart-service",
+        "automatic": true
+      }
+    ],
+    "status": "open",
+    "remediation_runs": []
+  },
+  {
+    "id": "INC-20251110-045503",
+    "created_at": "2025-11-10T04:55:03.325632+00:00",
+    "severity": "P3",
+    "services_affected": [
+      "unknown"
+    ],
+    "summary": "Alert from Service Bus",
+    "correlation_ids": [],
+    "correlated_logs": [
+      {
+        "id": "INC-20251110-045459-a1d6b5",
+        "created_at": "2025-11-10T04:54:59.942760+00:00",
+        "severity": "P3",
+        "services_affected": [
+          "orders-api"
+        ],
+        "summary": "CPU threshold exceeded on node",
+        "correlation_ids": [
+          "b4a3bef3-cfb6-41b3-b0cb-a4fbafe021b0"
+        ],
+        "correlated_logs": [
+          {
+            "timestamp": "2025-11-10T04:54:59.942760+00:00",
+            "service": "orders-api",
+            "message": "CPU threshold exceeded on node",
+            "region": "eastus2",
+            "latency_ms": null,
+            "tags": {}
+          }
+        ],
+        "root_cause_hints": [
+          {
+            "hint": "High CPU on dependent service",
+            "confidence": 0.6
+          }
+        ],
+        "remediation_suggestions": [
+          {
+            "action": "scale-out-service",
+            "automatic": true
+          }
+        ],
+        "status": "open",
+        "remediation_runs": []
+      }
+    ],
+    "root_cause_hints": [
+      {
+        "hint": "Function processed alert",
+        "confidence": 0.3
+      }
+    ],
+    "remediation_suggestions": [
+      {
+        "action": "restart-service",
+        "automatic": true
+      }
+    ],
+    "status": "open",
+    "remediation_runs": []
+  },
+  {
+    "id": "INC-20251110-045600",
+    "created_at": "2025-11-10T04:56:00.139154+00:00",
+    "severity": "P1",
+    "services_affected": [
+      "unknown"
+    ],
+    "summary": "Alert from Service Bus",
+    "correlation_ids": [],
+    "correlated_logs": [
+      {
+        "id": "INC-20251110-045556-6b5d1e",
+        "created_at": "2025-11-10T04:55:56.979472+00:00",
+        "severity": "P1",
+        "services_affected": [
+          "payments-api"
+        ],
+        "summary": "Database timeout executing query SELECT ...",
+        "correlation_ids": [
+          "eef461d0-592a-4bae-bb1a-bf1ef711b783"
+        ],
+        "correlated_logs": [
+          {
+            "timestamp": "2025-11-10T04:55:56.979472+00:00",
+            "service": "payments-api",
+            "message": "Database timeout executing query SELECT ...",
+            "region": "eastus",
+            "latency_ms": null,
+            "tags": {}
+          }
+        ],
+        "root_cause_hints": [
+          {
+            "hint": "Probable DB/network timeout",
+            "confidence": 0.7
+          }
+        ],
+        "remediation_suggestions": [
+          {
+            "action": "scale-db-readreplica",
+            "automatic": false
+          },
+          {
+            "action": "increase-connection-pool",
+            "automatic": false
+          }
+        ],
+        "status": "open",
+        "remediation_runs": []
+      }
+    ],
+    "root_cause_hints": [
+      {
+        "hint": "Function processed alert",
+        "confidence": 0.3
+      }
+    ],
+    "remediation_suggestions": [
+      {
+        "action": "restart-service",
+        "automatic": true
+      }
+    ],
+    "status": "open",
+    "remediation_runs": []
+  },
+  {
+    "id": "INC-20251110-045604",
+    "created_at": "2025-11-10T04:56:04.408030+00:00",
+    "severity": "P2",
+    "services_affected": [
+      "unknown"
+    ],
+    "summary": "Alert from Service Bus",
+    "correlation_ids": [],
+    "correlated_logs": [
+      {
+        "id": "INC-20251110-045601-8ec57e",
+        "created_at": "2025-11-10T04:56:01.311222+00:00",
+        "severity": "P2",
+        "services_affected": [
+          "auth-service"
+        ],
+        "summary": "Authentication token validation failed",
+        "correlation_ids": [
+          "db16a90e-8d0a-4f8a-a9fa-0fd52cc9834d"
+        ],
+        "correlated_logs": [
+          {
+            "timestamp": "2025-11-10T04:56:01.311222+00:00",
+            "service": "auth-service",
+            "message": "Authentication token validation failed",
+            "region": "westus",
+            "latency_ms": null,
+            "tags": {}
+          }
+        ],
+        "root_cause_hints": [
+          {
+            "hint": "Auth token validation failures",
+            "confidence": 0.55
+          }
+        ],
+        "remediation_suggestions": [
+          {
+            "action": "rotate-client-secrets",
+            "automatic": false
+          }
+        ],
+        "status": "open",
+        "remediation_runs": []
+      }
+    ],
+    "root_cause_hints": [
+      {
+        "hint": "Function processed alert",
+        "confidence": 0.3
+      }
+    ],
+    "remediation_suggestions": [
+      {
+        "action": "restart-service",
+        "automatic": true
+      }
+    ],
+    "status": "open",
+    "remediation_runs": []
+  },
+  {
+    "id": "INC-20251110-045608",
+    "created_at": "2025-11-10T04:56:08.853269+00:00",
+    "severity": "P2",
+    "services_affected": [
+      "unknown"
+    ],
+    "summary": "Alert from Service Bus",
+    "correlation_ids": [],
+    "correlated_logs": [
+      {
+        "id": "INC-20251110-045605-f8b8db",
+        "created_at": "2025-11-10T04:56:05.620304+00:00",
+        "severity": "P2",
+        "services_affected": [
+          "auth-service"
+        ],
+        "summary": "Authentication token validation failed",
+        "correlation_ids": [
+          "1e3eaa89-4712-4582-950a-e9aef4a14208"
+        ],
+        "correlated_logs": [
+          {
+            "timestamp": "2025-11-10T04:56:05.620304+00:00",
+            "service": "auth-service",
+            "message": "Authentication token validation failed",
+            "region": "westus",
+            "latency_ms": null,
+            "tags": {}
+          }
+        ],
+        "root_cause_hints": [
+          {
+            "hint": "Auth token validation failures",
+            "confidence": 0.55
+          }
+        ],
+        "remediation_suggestions": [
+          {
+            "action": "rotate-client-secrets",
+            "automatic": false
+          }
+        ],
+        "status": "open",
+        "remediation_runs": []
+      }
+    ],
+    "root_cause_hints": [
+      {
+        "hint": "Function processed alert",
+        "confidence": 0.3
+      }
+    ],
+    "remediation_suggestions": [
+      {
+        "action": "restart-service",
+        "automatic": true
+      }
+    ],
+    "status": "open",
+    "remediation_runs": []
+  },
+  {
+    "id": "INC-20251110-045615",
+    "created_at": "2025-11-10T04:56:15.117843+00:00",
+    "severity": "P3",
+    "services_affected": [
+      "unknown"
+    ],
+    "summary": "Alert from Service Bus",
+    "correlation_ids": [],
+    "correlated_logs": [
+      {
+        "id": "INC-20251110-045611-84dbdb",
+        "created_at": "2025-11-10T04:56:11.873306+00:00",
+        "severity": "P3",
+        "services_affected": [
+          "orders-api"
+        ],
+        "summary": "CPU threshold exceeded on node",
+        "correlation_ids": [
+          "11409497-d91b-47eb-9ff9-a479b236bb4d"
+        ],
+        "correlated_logs": [
+          {
+            "timestamp": "2025-11-10T04:56:11.873306+00:00",
+            "service": "orders-api",
+            "message": "CPU threshold exceeded on node",
+            "region": "eastus2",
+            "latency_ms": null,
+            "tags": {}
+          }
+        ],
+        "root_cause_hints": [
+          {
+            "hint": "High CPU on dependent service",
+            "confidence": 0.6
+          }
+        ],
+        "remediation_suggestions": [
+          {
+            "action": "scale-out-service",
+            "automatic": true
+          }
+        ],
+        "status": "open",
+        "remediation_runs": []
+      }
+    ],
+    "root_cause_hints": [
+      {
+        "hint": "Function processed alert",
+        "confidence": 0.3
+      }
+    ],
+    "remediation_suggestions": [
+      {
+        "action": "restart-service",
+        "automatic": true
+      }
+    ],
+    "status": "open",
+    "remediation_runs": []
+  },
+  {
+    "id": "INC-20251110-045619",
+    "created_at": "2025-11-10T04:56:19.419900+00:00",
+    "severity": "P2",
+    "services_affected": [
+      "unknown"
+    ],
+    "summary": "Alert from Service Bus",
+    "correlation_ids": [],
+    "correlated_logs": [
+      {
+        "id": "INC-20251110-045616-f3c4a8",
+        "created_at": "2025-11-10T04:56:16.241091+00:00",
+        "severity": "P2",
+        "services_affected": [
+          "auth-service"
+        ],
+        "summary": "Authentication token validation failed",
+        "correlation_ids": [
+          "e04e36c5-abbb-44ac-91a5-bf14d2416677"
+        ],
+        "correlated_logs": [
+          {
+            "timestamp": "2025-11-10T04:56:16.241091+00:00",
+            "service": "auth-service",
+            "message": "Authentication token validation failed",
+            "region": "westus",
+            "latency_ms": null,
+            "tags": {}
+          }
+        ],
+        "root_cause_hints": [
+          {
+            "hint": "Auth token validation failures",
+            "confidence": 0.55
+          }
+        ],
+        "remediation_suggestions": [
+          {
+            "action": "rotate-client-secrets",
+            "automatic": false
+          }
+        ],
+        "status": "open",
+        "remediation_runs": []
+      }
+    ],
+    "root_cause_hints": [
+      {
+        "hint": "Function processed alert",
+        "confidence": 0.3
+      }
+    ],
+    "remediation_suggestions": [
+      {
+        "action": "restart-service",
+        "automatic": true
+      }
+    ],
+    "status": "open",
+    "remediation_runs": []
+  },
+  {
+    "id": "INC-20251110-045623",
+    "created_at": "2025-11-10T04:56:23.738246+00:00",
+    "severity": "P1",
+    "services_affected": [
+      "unknown"
+    ],
+    "summary": "Alert from Service Bus",
+    "correlation_ids": [],
+    "correlated_logs": [
+      {
+        "id": "INC-20251110-045620-ce378d",
+        "created_at": "2025-11-10T04:56:20.567413+00:00",
+        "severity": "P1",
+        "services_affected": [
+          "payments-api"
+        ],
+        "summary": "Database timeout executing query SELECT ...",
+        "correlation_ids": [
+          "b570e3fa-3852-4ea9-99f8-564ce513be92"
+        ],
+        "correlated_logs": [
+          {
+            "timestamp": "2025-11-10T04:56:20.567413+00:00",
+            "service": "payments-api",
+            "message": "Database timeout executing query SELECT ...",
+            "region": "eastus",
+            "latency_ms": null,
+            "tags": {}
+          }
+        ],
+        "root_cause_hints": [
+          {
+            "hint": "Probable DB/network timeout",
+            "confidence": 0.7
+          }
+        ],
+        "remediation_suggestions": [
+          {
+            "action": "scale-db-readreplica",
+            "automatic": false
+          },
+          {
+            "action": "increase-connection-pool",
+            "automatic": false
+          }
+        ],
+        "status": "open",
+        "remediation_runs": []
+      }
+    ],
+    "root_cause_hints": [
+      {
+        "hint": "Function processed alert",
+        "confidence": 0.3
+      }
+    ],
+    "remediation_suggestions": [
+      {
+        "action": "restart-service",
+        "automatic": true
+      }
+    ],
+    "status": "open",
+    "remediation_runs": []
+  },
+  {
+    "id": "INC-20251110-045630",
+    "created_at": "2025-11-10T04:56:30.209495+00:00",
+    "severity": "P2",
+    "services_affected": [
+      "unknown"
+    ],
+    "summary": "Alert from Service Bus",
+    "correlation_ids": [],
+    "correlated_logs": [
+      {
+        "id": "INC-20251110-045626-d63d86",
+        "created_at": "2025-11-10T04:56:26.906916+00:00",
+        "severity": "P2",
+        "services_affected": [
+          "auth-service"
+        ],
+        "summary": "Authentication token validation failed",
+        "correlation_ids": [
+          "c4d6800c-5975-49ae-ad48-c38712327bc5"
+        ],
+        "correlated_logs": [
+          {
+            "timestamp": "2025-11-10T04:56:26.906916+00:00",
+            "service": "auth-service",
+            "message": "Authentication token validation failed",
+            "region": "westus",
+            "latency_ms": null,
+            "tags": {}
+          }
+        ],
+        "root_cause_hints": [
+          {
+            "hint": "Auth token validation failures",
+            "confidence": 0.55
+          }
+        ],
+        "remediation_suggestions": [
+          {
+            "action": "rotate-client-secrets",
+            "automatic": false
+          }
+        ],
+        "status": "open",
+        "remediation_runs": []
+      }
+    ],
+    "root_cause_hints": [
+      {
+        "hint": "Function processed alert",
+        "confidence": 0.3
+      }
+    ],
+    "remediation_suggestions": [
+      {
+        "action": "restart-service",
+        "automatic": true
+      }
+    ],
+    "status": "open",
+    "remediation_runs": []
+  },
+  {
+    "id": "INC-20251110-045634",
+    "created_at": "2025-11-10T04:56:34.785984+00:00",
+    "severity": "P3",
+    "services_affected": [
+      "unknown"
+    ],
+    "summary": "Alert from Service Bus",
+    "correlation_ids": [],
+    "correlated_logs": [
+      {
+        "id": "INC-20251110-045631-45c594",
+        "created_at": "2025-11-10T04:56:31.316695+00:00",
+        "severity": "P3",
+        "services_affected": [
+          "orders-api"
+        ],
+        "summary": "CPU threshold exceeded on node",
+        "correlation_ids": [
+          "65f771e1-6375-4d18-8c17-c5fb679676d0"
+        ],
+        "correlated_logs": [
+          {
+            "timestamp": "2025-11-10T04:56:31.316695+00:00",
+            "service": "orders-api",
+            "message": "CPU threshold exceeded on node",
+            "region": "eastus2",
+            "latency_ms": null,
+            "tags": {}
+          }
+        ],
+        "root_cause_hints": [
+          {
+            "hint": "High CPU on dependent service",
+            "confidence": 0.6
+          }
+        ],
+        "remediation_suggestions": [
+          {
+            "action": "scale-out-service",
+            "automatic": true
+          }
+        ],
+        "status": "open",
+        "remediation_runs": []
+      }
+    ],
+    "root_cause_hints": [
+      {
+        "hint": "Function processed alert",
+        "confidence": 0.3
+      }
+    ],
+    "remediation_suggestions": [
+      {
+        "action": "restart-service",
+        "automatic": true
+      }
+    ],
+    "status": "open",
+    "remediation_runs": []
+  },
+  {
+    "id": "INC-20251110-045639",
+    "created_at": "2025-11-10T04:56:39.360076+00:00",
+    "severity": "P1",
+    "services_affected": [
+      "unknown"
+    ],
+    "summary": "Alert from Service Bus",
+    "correlation_ids": [],
+    "correlated_logs": [
+      {
+        "id": "INC-20251110-045635-46747c",
+        "created_at": "2025-11-10T04:56:35.905203+00:00",
+        "severity": "P1",
+        "services_affected": [
+          "payments-api"
+        ],
+        "summary": "Database timeout executing query SELECT ...",
+        "correlation_ids": [
+          "0e8fcd15-6cdc-4d16-a623-5bd92c38a317"
+        ],
+        "correlated_logs": [
+          {
+            "timestamp": "2025-11-10T04:56:35.905203+00:00",
+            "service": "payments-api",
+            "message": "Database timeout executing query SELECT ...",
+            "region": "eastus",
+            "latency_ms": null,
+            "tags": {}
+          }
+        ],
+        "root_cause_hints": [
+          {
+            "hint": "Probable DB/network timeout",
+            "confidence": 0.7
+          }
+        ],
+        "remediation_suggestions": [
+          {
+            "action": "scale-db-readreplica",
+            "automatic": false
+          },
+          {
+            "action": "increase-connection-pool",
+            "automatic": false
+          }
+        ],
+        "status": "open",
+        "remediation_runs": []
+      }
+    ],
+    "root_cause_hints": [
+      {
+        "hint": "Function processed alert",
+        "confidence": 0.3
+      }
+    ],
+    "remediation_suggestions": [
+      {
+        "action": "restart-service",
+        "automatic": true
+      }
+    ],
+    "status": "open",
+    "remediation_runs": []
+  },
+  {
+    "id": "INC-20251110-045647",
+    "created_at": "2025-11-10T04:56:47.923975+00:00",
+    "severity": "P2",
+    "services_affected": [
+      "unknown"
+    ],
+    "summary": "Alert from Service Bus",
+    "correlation_ids": [],
+    "correlated_logs": [
+      {
+        "id": "INC-20251110-045644-d3dc23",
+        "created_at": "2025-11-10T04:56:44.665424+00:00",
+        "severity": "P2",
+        "services_affected": [
+          "auth-service"
+        ],
+        "summary": "Authentication token validation failed",
+        "correlation_ids": [
+          "80b83c02-8869-44af-9acc-241689e7c3ac"
+        ],
+        "correlated_logs": [
+          {
+            "timestamp": "2025-11-10T04:56:44.665424+00:00",
+            "service": "auth-service",
+            "message": "Authentication token validation failed",
+            "region": "westus",
+            "latency_ms": null,
+            "tags": {}
+          }
+        ],
+        "root_cause_hints": [
+          {
+            "hint": "Auth token validation failures",
+            "confidence": 0.55
+          }
+        ],
+        "remediation_suggestions": [
+          {
+            "action": "rotate-client-secrets",
+            "automatic": false
+          }
+        ],
+        "status": "open",
+        "remediation_runs": []
+      }
+    ],
+    "root_cause_hints": [
+      {
+        "hint": "Function processed alert",
+        "confidence": 0.3
+      }
+    ],
+    "remediation_suggestions": [
+      {
+        "action": "restart-service",
+        "automatic": true
+      }
+    ],
+    "status": "open",
+    "remediation_runs": []
+  },
+  {
+    "id": "INC-20251110-045652",
+    "created_at": "2025-11-10T04:56:52.266116+00:00",
+    "severity": "P1",
+    "services_affected": [
+      "unknown"
+    ],
+    "summary": "Alert from Service Bus",
+    "correlation_ids": [],
+    "correlated_logs": [
+      {
+        "id": "INC-20251110-045649-ad1771",
+        "created_at": "2025-11-10T04:56:49.061525+00:00",
+        "severity": "P1",
+        "services_affected": [
+          "payments-api"
+        ],
+        "summary": "Database timeout executing query SELECT ...",
+        "correlation_ids": [
+          "9a6a4887-53d1-4718-9197-a25db1d67340"
+        ],
+        "correlated_logs": [
+          {
+            "timestamp": "2025-11-10T04:56:49.061525+00:00",
+            "service": "payments-api",
+            "message": "Database timeout executing query SELECT ...",
+            "region": "eastus",
+            "latency_ms": null,
+            "tags": {}
+          }
+        ],
+        "root_cause_hints": [
+          {
+            "hint": "Probable DB/network timeout",
+            "confidence": 0.7
+          }
+        ],
+        "remediation_suggestions": [
+          {
+            "action": "scale-db-readreplica",
+            "automatic": false
+          },
+          {
+            "action": "increase-connection-pool",
+            "automatic": false
+          }
+        ],
+        "status": "open",
+        "remediation_runs": []
+      }
+    ],
+    "root_cause_hints": [
+      {
+        "hint": "Function processed alert",
+        "confidence": 0.3
+      }
+    ],
+    "remediation_suggestions": [
+      {
+        "action": "restart-service",
+        "automatic": true
+      }
+    ],
+    "status": "open",
+    "remediation_runs": []
+  },
+  {
+    "id": "INC-20251110-045656",
+    "created_at": "2025-11-10T04:56:56.591399+00:00",
+    "severity": "P2",
+    "services_affected": [
+      "unknown"
+    ],
+    "summary": "Alert from Service Bus",
+    "correlation_ids": [],
+    "correlated_logs": [
+      {
+        "id": "INC-20251110-045653-a0302f",
+        "created_at": "2025-11-10T04:56:53.419217+00:00",
+        "severity": "P2",
+        "services_affected": [
+          "auth-service"
+        ],
+        "summary": "Authentication token validation failed",
+        "correlation_ids": [
+          "a7cbe4f6-1d65-4399-9d8c-9dc585086b1f"
+        ],
+        "correlated_logs": [
+          {
+            "timestamp": "2025-11-10T04:56:53.419217+00:00",
+            "service": "auth-service",
+            "message": "Authentication token validation failed",
+            "region": "westus",
+            "latency_ms": null,
+            "tags": {}
+          }
+        ],
+        "root_cause_hints": [
+          {
+            "hint": "Auth token validation failures",
+            "confidence": 0.55
+          }
+        ],
+        "remediation_suggestions": [
+          {
+            "action": "rotate-client-secrets",
+            "automatic": false
+          }
+        ],
+        "status": "open",
+        "remediation_runs": []
+      }
+    ],
+    "root_cause_hints": [
+      {
+        "hint": "Function processed alert",
+        "confidence": 0.3
+      }
+    ],
+    "remediation_suggestions": [
+      {
+        "action": "restart-service",
+        "automatic": true
+      }
+    ],
+    "status": "open",
+    "remediation_runs": []
+  },
+  {
+    "id": "INC-20251110-045702",
+    "created_at": "2025-11-10T04:57:02.976517+00:00",
+    "severity": "P2",
+    "services_affected": [
+      "unknown"
+    ],
+    "summary": "Alert from Service Bus",
+    "correlation_ids": [],
+    "correlated_logs": [
+      {
+        "id": "INC-20251110-045659-5bc5c5",
+        "created_at": "2025-11-10T04:56:59.653200+00:00",
+        "severity": "P2",
+        "services_affected": [
+          "auth-service"
+        ],
+        "summary": "Authentication token validation failed",
+        "correlation_ids": [
+          "a35736f2-60be-44a9-9c68-dbc9c16f36e6"
+        ],
+        "correlated_logs": [
+          {
+            "timestamp": "2025-11-10T04:56:59.653200+00:00",
+            "service": "auth-service",
+            "message": "Authentication token validation failed",
+            "region": "westus",
+            "latency_ms": null,
+            "tags": {}
+          }
+        ],
+        "root_cause_hints": [
+          {
+            "hint": "Auth token validation failures",
+            "confidence": 0.55
+          }
+        ],
+        "remediation_suggestions": [
+          {
+            "action": "rotate-client-secrets",
+            "automatic": false
+          }
+        ],
+        "status": "open",
+        "remediation_runs": []
+      }
+    ],
+    "root_cause_hints": [
+      {
+        "hint": "Function processed alert",
+        "confidence": 0.3
+      }
+    ],
+    "remediation_suggestions": [
+      {
+        "action": "restart-service",
+        "automatic": true
+      }
+    ],
+    "status": "open",
+    "remediation_runs": []
+  },
+  {
+    "id": "INC-20251110-045707",
+    "created_at": "2025-11-10T04:57:07.835122+00:00",
+    "severity": "P3",
+    "services_affected": [
+      "unknown"
+    ],
+    "summary": "Alert from Service Bus",
+    "correlation_ids": [],
+    "correlated_logs": [
+      {
+        "id": "INC-20251110-045704-069c3d",
+        "created_at": "2025-11-10T04:57:04.102796+00:00",
+        "severity": "P3",
+        "services_affected": [
+          "orders-api"
+        ],
+        "summary": "CPU threshold exceeded on node",
+        "correlation_ids": [
+          "92a3e67b-49ad-4e14-b54b-b79944904c57"
+        ],
+        "correlated_logs": [
+          {
+            "timestamp": "2025-11-10T04:57:04.102796+00:00",
+            "service": "orders-api",
+            "message": "CPU threshold exceeded on node",
+            "region": "eastus2",
+            "latency_ms": null,
+            "tags": {}
+          }
+        ],
+        "root_cause_hints": [
+          {
+            "hint": "High CPU on dependent service",
+            "confidence": 0.6
+          }
+        ],
+        "remediation_suggestions": [
+          {
+            "action": "scale-out-service",
+            "automatic": true
+          }
+        ],
+        "status": "open",
+        "remediation_runs": []
+      }
+    ],
+    "root_cause_hints": [
+      {
+        "hint": "Function processed alert",
+        "confidence": 0.3
+      }
+    ],
+    "remediation_suggestions": [
+      {
+        "action": "restart-service",
+        "automatic": true
+      }
+    ],
+    "status": "open",
+    "remediation_runs": []
+  },
+  {
+    "id": "INC-20251110-045712",
+    "created_at": "2025-11-10T04:57:12.282633+00:00",
+    "severity": "P2",
+    "services_affected": [
+      "unknown"
+    ],
+    "summary": "Alert from Service Bus",
+    "correlation_ids": [],
+    "correlated_logs": [
+      {
+        "id": "INC-20251110-045708-eed140",
+        "created_at": "2025-11-10T04:57:08.865619+00:00",
+        "severity": "P2",
+        "services_affected": [
+          "auth-service"
+        ],
+        "summary": "Authentication token validation failed",
+        "correlation_ids": [
+          "60ad8b00-f154-4749-a7a1-0a7233058c42"
+        ],
+        "correlated_logs": [
+          {
+            "timestamp": "2025-11-10T04:57:08.865619+00:00",
+            "service": "auth-service",
+            "message": "Authentication token validation failed",
+            "region": "westus",
+            "latency_ms": null,
+            "tags": {}
+          }
+        ],
+        "root_cause_hints": [
+          {
+            "hint": "Auth token validation failures",
+            "confidence": 0.55
+          }
+        ],
+        "remediation_suggestions": [
+          {
+            "action": "rotate-client-secrets",
+            "automatic": false
+          }
+        ],
+        "status": "open",
+        "remediation_runs": []
+      }
+    ],
+    "root_cause_hints": [
+      {
+        "hint": "Function processed alert",
+        "confidence": 0.3
+      }
+    ],
+    "remediation_suggestions": [
+      {
+        "action": "restart-service",
+        "automatic": true
+      }
+    ],
+    "status": "open",
+    "remediation_runs": []
+  },
+  {
+    "id": "INC-20251110-050710",
+    "created_at": "2025-11-10T05:07:10.052607+00:00",
+    "severity": "P1",
+    "services_affected": [
+      "unknown"
+    ],
+    "summary": "Alert from Service Bus",
+    "correlation_ids": [],
+    "correlated_logs": [
+      {
+        "id": "INC-20251110-050705-191899",
+        "created_at": "2025-11-10T05:07:05.334500+00:00",
+        "severity": "P1",
+        "services_affected": [
+          "payments-api"
+        ],
+        "summary": "Database timeout executing query SELECT ...",
+        "correlation_ids": [
+          "a70b89b1-3f73-42c1-a71c-e8fa9d8415c1"
+        ],
+        "correlated_logs": [
+          {
+            "timestamp": "2025-11-10T05:07:05.334500+00:00",
+            "service": "payments-api",
+            "message": "Database timeout executing query SELECT ...",
+            "region": "eastus",
+            "latency_ms": null,
+            "tags": {}
+          }
+        ],
+        "root_cause_hints": [
+          {
+            "hint": "Probable DB/network timeout",
+            "confidence": 0.7
+          }
+        ],
+        "remediation_suggestions": [
+          {
+            "action": "scale-db-readreplica",
+            "automatic": false
+          },
+          {
+            "action": "increase-connection-pool",
+            "automatic": false
+          }
+        ],
+        "status": "open",
+        "remediation_runs": []
+      }
+    ],
+    "root_cause_hints": [
+      {
+        "hint": "Function processed alert",
+        "confidence": 0.3
+      }
+    ],
+    "remediation_suggestions": [
+      {
+        "action": "restart-service",
+        "automatic": true
+      }
+    ],
+    "status": "open",
+    "remediation_runs": []
+  },
+  {
+    "id": "INC-20251110-050714",
+    "created_at": "2025-11-10T05:07:14.244595+00:00",
+    "severity": "P3",
+    "services_affected": [
+      "unknown"
+    ],
+    "summary": "Alert from Service Bus",
+    "correlation_ids": [],
+    "correlated_logs": [
+      {
+        "id": "INC-20251110-050711-7593c7",
+        "created_at": "2025-11-10T05:07:11.101468+00:00",
+        "severity": "P3",
+        "services_affected": [
+          "orders-api"
+        ],
+        "summary": "CPU threshold exceeded on node",
+        "correlation_ids": [
+          "4350b2bd-5436-41d5-a3d0-bfa4090ba2bb"
+        ],
+        "correlated_logs": [
+          {
+            "timestamp": "2025-11-10T05:07:11.101468+00:00",
+            "service": "orders-api",
+            "message": "CPU threshold exceeded on node",
+            "region": "eastus2",
+            "latency_ms": null,
+            "tags": {}
+          }
+        ],
+        "root_cause_hints": [
+          {
+            "hint": "High CPU on dependent service",
+            "confidence": 0.6
+          }
+        ],
+        "remediation_suggestions": [
+          {
+            "action": "scale-out-service",
+            "automatic": true
+          }
+        ],
+        "status": "open",
+        "remediation_runs": []
+      }
+    ],
+    "root_cause_hints": [
+      {
+        "hint": "Function processed alert",
+        "confidence": 0.3
+      }
+    ],
+    "remediation_suggestions": [
+      {
+        "action": "restart-service",
+        "automatic": true
+      }
+    ],
+    "status": "open",
+    "remediation_runs": []
+  },
+  {
+    "id": "INC-20251110-050718",
+    "created_at": "2025-11-10T05:07:18.616052+00:00",
+    "severity": "P1",
+    "services_affected": [
+      "unknown"
+    ],
+    "summary": "Alert from Service Bus",
+    "correlation_ids": [],
+    "correlated_logs": [
+      {
+        "id": "INC-20251110-050715-dbe0ad",
+        "created_at": "2025-11-10T05:07:15.394880+00:00",
+        "severity": "P1",
+        "services_affected": [
+          "payments-api"
+        ],
+        "summary": "Database timeout executing query SELECT ...",
+        "correlation_ids": [
+          "68db4f1e-9810-4d20-973b-79fb8b0b18b1"
+        ],
+        "correlated_logs": [
+          {
+            "timestamp": "2025-11-10T05:07:15.394880+00:00",
+            "service": "payments-api",
+            "message": "Database timeout executing query SELECT ...",
+            "region": "eastus",
+            "latency_ms": null,
+            "tags": {}
+          }
+        ],
+        "root_cause_hints": [
+          {
+            "hint": "Probable DB/network timeout",
+            "confidence": 0.7
+          }
+        ],
+        "remediation_suggestions": [
+          {
+            "action": "scale-db-readreplica",
+            "automatic": false
+          },
+          {
+            "action": "increase-connection-pool",
+            "automatic": false
+          }
+        ],
+        "status": "open",
+        "remediation_runs": []
+      }
+    ],
+    "root_cause_hints": [
+      {
+        "hint": "Function processed alert",
+        "confidence": 0.3
+      }
+    ],
+    "remediation_suggestions": [
+      {
+        "action": "restart-service",
+        "automatic": true
+      }
+    ],
+    "status": "open",
+    "remediation_runs": []
+  },
+  {
+    "id": "INC-20251110-050808",
+    "created_at": "2025-11-10T05:08:08.690465+00:00",
+    "severity": "P1",
+    "services_affected": [
+      "unknown"
+    ],
+    "summary": "Alert from Service Bus",
+    "correlation_ids": [],
+    "correlated_logs": [
+      {
+        "id": "INC-20251110-050805-1d2c59",
+        "created_at": "2025-11-10T05:08:05.436936+00:00",
+        "severity": "P1",
+        "services_affected": [
+          "payments-api"
+        ],
+        "summary": "Database timeout executing query SELECT ...",
+        "correlation_ids": [
+          "4f60657e-8fe4-4403-8e35-3f39c6c485dc"
+        ],
+        "correlated_logs": [
+          {
+            "timestamp": "2025-11-10T05:08:05.436936+00:00",
+            "service": "payments-api",
+            "message": "Database timeout executing query SELECT ...",
+            "region": "eastus",
+            "latency_ms": null,
+            "tags": {}
+          }
+        ],
+        "root_cause_hints": [
+          {
+            "hint": "Probable DB/network timeout",
+            "confidence": 0.7
+          }
+        ],
+        "remediation_suggestions": [
+          {
+            "action": "scale-db-readreplica",
+            "automatic": false
+          },
+          {
+            "action": "increase-connection-pool",
+            "automatic": false
+          }
+        ],
+        "status": "open",
+        "remediation_runs": []
+      }
+    ],
+    "root_cause_hints": [
+      {
+        "hint": "Function processed alert",
+        "confidence": 0.3
+      }
+    ],
+    "remediation_suggestions": [
+      {
+        "action": "restart-service",
+        "automatic": true
+      }
+    ],
+    "status": "open",
+    "remediation_runs": []
+  },
+  {
+    "id": "INC-20251110-050813",
+    "created_at": "2025-11-10T05:08:13.162755+00:00",
+    "severity": "P2",
+    "services_affected": [
+      "unknown"
+    ],
+    "summary": "Alert from Service Bus",
+    "correlation_ids": [],
+    "correlated_logs": [
+      {
+        "id": "INC-20251110-050809-5441c7",
+        "created_at": "2025-11-10T05:08:09.832493+00:00",
+        "severity": "P2",
+        "services_affected": [
+          "auth-service"
+        ],
+        "summary": "Authentication token validation failed",
+        "correlation_ids": [
+          "21559ba0-14c1-444b-b04f-21a6a6c3eb07"
+        ],
+        "correlated_logs": [
+          {
+            "timestamp": "2025-11-10T05:08:09.832493+00:00",
+            "service": "auth-service",
+            "message": "Authentication token validation failed",
+            "region": "westus",
+            "latency_ms": null,
+            "tags": {}
+          }
+        ],
+        "root_cause_hints": [
+          {
+            "hint": "Auth token validation failures",
+            "confidence": 0.55
+          }
+        ],
+        "remediation_suggestions": [
+          {
+            "action": "rotate-client-secrets",
+            "automatic": false
+          }
+        ],
+        "status": "open",
+        "remediation_runs": []
+      }
+    ],
+    "root_cause_hints": [
+      {
+        "hint": "Function processed alert",
+        "confidence": 0.3
+      }
+    ],
+    "remediation_suggestions": [
+      {
+        "action": "restart-service",
+        "automatic": true
+      }
+    ],
+    "status": "open",
+    "remediation_runs": []
+  },
+  {
+    "id": "INC-20251110-050817",
+    "created_at": "2025-11-10T05:08:17.530595+00:00",
+    "severity": "P1",
+    "services_affected": [
+      "unknown"
+    ],
+    "summary": "Alert from Service Bus",
+    "correlation_ids": [],
+    "correlated_logs": [
+      {
+        "id": "INC-20251110-050814-c7422f",
+        "created_at": "2025-11-10T05:08:14.237253+00:00",
+        "severity": "P1",
+        "services_affected": [
+          "payments-api"
+        ],
+        "summary": "Database timeout executing query SELECT ...",
+        "correlation_ids": [
+          "2c84e22b-09ab-4953-a074-2b922f4986cd"
+        ],
+        "correlated_logs": [
+          {
+            "timestamp": "2025-11-10T05:08:14.237253+00:00",
+            "service": "payments-api",
+            "message": "Database timeout executing query SELECT ...",
+            "region": "eastus",
+            "latency_ms": null,
+            "tags": {}
+          }
+        ],
+        "root_cause_hints": [
+          {
+            "hint": "Probable DB/network timeout",
+            "confidence": 0.7
+          }
+        ],
+        "remediation_suggestions": [
+          {
+            "action": "scale-db-readreplica",
+            "automatic": false
+          },
+          {
+            "action": "increase-connection-pool",
+            "automatic": false
+          }
+        ],
+        "status": "open",
+        "remediation_runs": []
+      }
+    ],
+    "root_cause_hints": [
+      {
+        "hint": "Function processed alert",
+        "confidence": 0.3
+      }
+    ],
+    "remediation_suggestions": [
+      {
+        "action": "restart-service",
+        "automatic": true
+      }
+    ],
+    "status": "open",
+    "remediation_runs": []
+  },
+  {
+    "id": "INC-20251110-050824",
+    "created_at": "2025-11-10T05:08:24.408970+00:00",
+    "severity": "P3",
+    "services_affected": [
+      "unknown"
+    ],
+    "summary": "Alert from Service Bus",
+    "correlation_ids": [],
+    "correlated_logs": [
+      {
+        "id": "INC-20251110-050821-d9718d",
+        "created_at": "2025-11-10T05:08:21.122481+00:00",
+        "severity": "P3",
+        "services_affected": [
+          "orders-api"
+        ],
+        "summary": "CPU threshold exceeded on node",
+        "correlation_ids": [
+          "24805e12-2ba7-4462-93a0-d4b1ddfce4c1"
+        ],
+        "correlated_logs": [
+          {
+            "timestamp": "2025-11-10T05:08:21.122481+00:00",
+            "service": "orders-api",
+            "message": "CPU threshold exceeded on node",
+            "region": "eastus2",
+            "latency_ms": null,
+            "tags": {}
+          }
+        ],
+        "root_cause_hints": [
+          {
+            "hint": "High CPU on dependent service",
+            "confidence": 0.6
+          }
+        ],
+        "remediation_suggestions": [
+          {
+            "action": "scale-out-service",
+            "automatic": true
+          }
+        ],
+        "status": "open",
+        "remediation_runs": []
+      }
+    ],
+    "root_cause_hints": [
+      {
+        "hint": "Function processed alert",
+        "confidence": 0.3
+      }
+    ],
+    "remediation_suggestions": [
+      {
+        "action": "restart-service",
+        "automatic": true
+      }
+    ],
+    "status": "open",
+    "remediation_runs": []
+  },
+  {
+    "id": "INC-20251110-050828",
+    "created_at": "2025-11-10T05:08:28.955031+00:00",
+    "severity": "P1",
+    "services_affected": [
+      "unknown"
+    ],
+    "summary": "Alert from Service Bus",
+    "correlation_ids": [],
+    "correlated_logs": [
+      {
+        "id": "INC-20251110-050825-5ce42d",
+        "created_at": "2025-11-10T05:08:25.560745+00:00",
+        "severity": "P1",
+        "services_affected": [
+          "payments-api"
+        ],
+        "summary": "Database timeout executing query SELECT ...",
+        "correlation_ids": [
+          "e9692e5b-d3ba-44f1-b1ab-eaed0e2684c1"
+        ],
+        "correlated_logs": [
+          {
+            "timestamp": "2025-11-10T05:08:25.560745+00:00",
+            "service": "payments-api",
+            "message": "Database timeout executing query SELECT ...",
+            "region": "eastus",
+            "latency_ms": null,
+            "tags": {}
+          }
+        ],
+        "root_cause_hints": [
+          {
+            "hint": "Probable DB/network timeout",
+            "confidence": 0.7
+          }
+        ],
+        "remediation_suggestions": [
+          {
+            "action": "scale-db-readreplica",
+            "automatic": false
+          },
+          {
+            "action": "increase-connection-pool",
+            "automatic": false
+          }
+        ],
+        "status": "open",
+        "remediation_runs": []
+      }
+    ],
+    "root_cause_hints": [
+      {
+        "hint": "Function processed alert",
+        "confidence": 0.3
+      }
+    ],
+    "remediation_suggestions": [
+      {
+        "action": "restart-service",
+        "automatic": true
+      }
+    ],
+    "status": "open",
+    "remediation_runs": []
+  },
+  {
+    "id": "INC-20251110-050833",
+    "created_at": "2025-11-10T05:08:33.482329+00:00",
+    "severity": "P2",
+    "services_affected": [
+      "unknown"
+    ],
+    "summary": "Alert from Service Bus",
+    "correlation_ids": [],
+    "correlated_logs": [
+      {
+        "id": "INC-20251110-050830-0e170c",
+        "created_at": "2025-11-10T05:08:30.089372+00:00",
+        "severity": "P2",
+        "services_affected": [
+          "auth-service"
+        ],
+        "summary": "Authentication token validation failed",
+        "correlation_ids": [
+          "6b8184e8-456f-4387-a9a6-41e77d03922f"
+        ],
+        "correlated_logs": [
+          {
+            "timestamp": "2025-11-10T05:08:30.089372+00:00",
+            "service": "auth-service",
+            "message": "Authentication token validation failed",
+            "region": "westus",
+            "latency_ms": null,
+            "tags": {}
+          }
+        ],
+        "root_cause_hints": [
+          {
+            "hint": "Auth token validation failures",
+            "confidence": 0.55
+          }
+        ],
+        "remediation_suggestions": [
+          {
+            "action": "rotate-client-secrets",
+            "automatic": false
+          }
+        ],
+        "status": "open",
+        "remediation_runs": []
+      }
+    ],
+    "root_cause_hints": [
+      {
+        "hint": "Function processed alert",
+        "confidence": 0.3
+      }
+    ],
+    "remediation_suggestions": [
+      {
+        "action": "restart-service",
+        "automatic": true
+      }
+    ],
+    "status": "open",
+    "remediation_runs": []
+  },
+  {
+    "id": "INC-20251110-050845",
+    "created_at": "2025-11-10T05:08:45.540826+00:00",
+    "severity": "P1",
+    "services_affected": [
+      "unknown"
+    ],
+    "summary": "Alert from Service Bus",
+    "correlation_ids": [],
+    "correlated_logs": [
+      {
+        "id": "INC-20251110-050842-ef9f9f",
+        "created_at": "2025-11-10T05:08:42.090578+00:00",
+        "severity": "P1",
+        "services_affected": [
+          "payments-api"
+        ],
+        "summary": "Database timeout executing query SELECT ...",
+        "correlation_ids": [
+          "54ec593f-16be-48e8-acfc-c960646f1fa1"
+        ],
+        "correlated_logs": [
+          {
+            "timestamp": "2025-11-10T05:08:42.090578+00:00",
+            "service": "payments-api",
+            "message": "Database timeout executing query SELECT ...",
+            "region": "eastus",
+            "latency_ms": null,
+            "tags": {}
+          }
+        ],
+        "root_cause_hints": [
+          {
+            "hint": "Probable DB/network timeout",
+            "confidence": 0.7
+          }
+        ],
+        "remediation_suggestions": [
+          {
+            "action": "scale-db-readreplica",
+            "automatic": false
+          },
+          {
+            "action": "increase-connection-pool",
+            "automatic": false
+          }
+        ],
+        "status": "open",
+        "remediation_runs": []
+      }
+    ],
+    "root_cause_hints": [
+      {
+        "hint": "Function processed alert",
+        "confidence": 0.3
+      }
+    ],
+    "remediation_suggestions": [
+      {
+        "action": "restart-service",
+        "automatic": true
+      }
+    ],
+    "status": "open",
+    "remediation_runs": []
+  },
+  {
+    "id": "INC-20251110-050849",
+    "created_at": "2025-11-10T05:08:49.758324+00:00",
+    "severity": "P2",
+    "services_affected": [
+      "unknown"
+    ],
+    "summary": "Alert from Service Bus",
+    "correlation_ids": [],
+    "correlated_logs": [
+      {
+        "id": "INC-20251110-050846-f29229",
+        "created_at": "2025-11-10T05:08:46.470082+00:00",
+        "severity": "P2",
+        "services_affected": [
+          "auth-service"
+        ],
+        "summary": "Authentication token validation failed",
+        "correlation_ids": [
+          "29688e06-9766-4895-9a44-3aa790ead0da"
+        ],
+        "correlated_logs": [
+          {
+            "timestamp": "2025-11-10T05:08:46.470082+00:00",
+            "service": "auth-service",
+            "message": "Authentication token validation failed",
+            "region": "westus",
+            "latency_ms": null,
+            "tags": {}
+          }
+        ],
+        "root_cause_hints": [
+          {
+            "hint": "Auth token validation failures",
+            "confidence": 0.55
+          }
+        ],
+        "remediation_suggestions": [
+          {
+            "action": "rotate-client-secrets",
+            "automatic": false
+          }
+        ],
+        "status": "open",
+        "remediation_runs": []
+      }
+    ],
+    "root_cause_hints": [
+      {
+        "hint": "Function processed alert",
+        "confidence": 0.3
+      }
+    ],
+    "remediation_suggestions": [
+      {
+        "action": "restart-service",
+        "automatic": true
+      }
+    ],
+    "status": "open",
+    "remediation_runs": []
+  },
+  {
+    "id": "INC-20251110-050854",
+    "created_at": "2025-11-10T05:08:54.053547+00:00",
+    "severity": "P3",
+    "services_affected": [
+      "unknown"
+    ],
+    "summary": "Alert from Service Bus",
+    "correlation_ids": [],
+    "correlated_logs": [
+      {
+        "id": "INC-20251110-050850-336bb6",
+        "created_at": "2025-11-10T05:08:50.843861+00:00",
+        "severity": "P3",
+        "services_affected": [
+          "orders-api"
+        ],
+        "summary": "CPU threshold exceeded on node",
+        "correlation_ids": [
+          "c81acf88-e434-49e7-8476-69df5347fc93"
+        ],
+        "correlated_logs": [
+          {
+            "timestamp": "2025-11-10T05:08:50.843861+00:00",
+            "service": "orders-api",
+            "message": "CPU threshold exceeded on node",
+            "region": "eastus2",
+            "latency_ms": null,
+            "tags": {}
+          }
+        ],
+        "root_cause_hints": [
+          {
+            "hint": "High CPU on dependent service",
+            "confidence": 0.6
+          }
+        ],
+        "remediation_suggestions": [
+          {
+            "action": "scale-out-service",
+            "automatic": true
+          }
+        ],
+        "status": "open",
+        "remediation_runs": []
+      }
+    ],
+    "root_cause_hints": [
+      {
+        "hint": "Function processed alert",
+        "confidence": 0.3
+      }
+    ],
+    "remediation_suggestions": [
+      {
+        "action": "restart-service",
+        "automatic": true
+      }
+    ],
+    "status": "open",
+    "remediation_runs": []
+  },
+  {
+    "id": "INC-20251110-050900",
+    "created_at": "2025-11-10T05:09:00.340955+00:00",
+    "severity": "P2",
+    "services_affected": [
+      "unknown"
+    ],
+    "summary": "Alert from Service Bus",
+    "correlation_ids": [],
+    "correlated_logs": [
+      {
+        "id": "INC-20251110-050857-570cc1",
+        "created_at": "2025-11-10T05:08:57.096380+00:00",
+        "severity": "P2",
+        "services_affected": [
+          "auth-service"
+        ],
+        "summary": "Authentication token validation failed",
+        "correlation_ids": [
+          "8c4e8134-b682-444a-bf4d-6bc8d4ffd82d"
+        ],
+        "correlated_logs": [
+          {
+            "timestamp": "2025-11-10T05:08:57.096380+00:00",
+            "service": "auth-service",
+            "message": "Authentication token validation failed",
+            "region": "westus",
+            "latency_ms": null,
+            "tags": {}
+          }
+        ],
+        "root_cause_hints": [
+          {
+            "hint": "Auth token validation failures",
+            "confidence": 0.55
+          }
+        ],
+        "remediation_suggestions": [
+          {
+            "action": "rotate-client-secrets",
+            "automatic": false
+          }
+        ],
+        "status": "open",
+        "remediation_runs": []
+      }
+    ],
+    "root_cause_hints": [
+      {
+        "hint": "Function processed alert",
+        "confidence": 0.3
+      }
+    ],
+    "remediation_suggestions": [
+      {
+        "action": "restart-service",
+        "automatic": true
+      }
+    ],
+    "status": "open",
+    "remediation_runs": []
+  },
+  {
+    "id": "INC-20251110-050904",
+    "created_at": "2025-11-10T05:09:04.797644+00:00",
+    "severity": "P3",
+    "services_affected": [
+      "unknown"
+    ],
+    "summary": "Alert from Service Bus",
+    "correlation_ids": [],
+    "correlated_logs": [
+      {
+        "id": "INC-20251110-050901-0a60a9",
+        "created_at": "2025-11-10T05:09:01.446466+00:00",
+        "severity": "P3",
+        "services_affected": [
+          "orders-api"
+        ],
+        "summary": "CPU threshold exceeded on node",
+        "correlation_ids": [
+          "d28706b2-6bc3-4336-a96f-d5d998a4ffb5"
+        ],
+        "correlated_logs": [
+          {
+            "timestamp": "2025-11-10T05:09:01.446466+00:00",
+            "service": "orders-api",
+            "message": "CPU threshold exceeded on node",
+            "region": "eastus2",
+            "latency_ms": null,
+            "tags": {}
+          }
+        ],
+        "root_cause_hints": [
+          {
+            "hint": "High CPU on dependent service",
+            "confidence": 0.6
+          }
+        ],
+        "remediation_suggestions": [
+          {
+            "action": "scale-out-service",
+            "automatic": true
+          }
+        ],
+        "status": "open",
+        "remediation_runs": []
+      }
+    ],
+    "root_cause_hints": [
+      {
+        "hint": "Function processed alert",
+        "confidence": 0.3
+      }
+    ],
+    "remediation_suggestions": [
+      {
+        "action": "restart-service",
+        "automatic": true
+      }
+    ],
+    "status": "open",
+    "remediation_runs": []
+  },
+  {
+    "id": "INC-20251110-050909",
+    "created_at": "2025-11-10T05:09:09.131801+00:00",
+    "severity": "P3",
+    "services_affected": [
+      "unknown"
+    ],
+    "summary": "Alert from Service Bus",
+    "correlation_ids": [],
+    "correlated_logs": [
+      {
+        "id": "INC-20251110-050905-3b7852",
+        "created_at": "2025-11-10T05:09:05.850949+00:00",
+        "severity": "P3",
+        "services_affected": [
+          "orders-api"
+        ],
+        "summary": "CPU threshold exceeded on node",
+        "correlation_ids": [
+          "38669ca4-891d-4eb0-a0f4-cd30e23671a4"
+        ],
+        "correlated_logs": [
+          {
+            "timestamp": "2025-11-10T05:09:05.850949+00:00",
+            "service": "orders-api",
+            "message": "CPU threshold exceeded on node",
+            "region": "eastus2",
+            "latency_ms": null,
+            "tags": {}
+          }
+        ],
+        "root_cause_hints": [
+          {
+            "hint": "High CPU on dependent service",
+            "confidence": 0.6
+          }
+        ],
+        "remediation_suggestions": [
+          {
+            "action": "scale-out-service",
+            "automatic": true
+          }
+        ],
+        "status": "open",
+        "remediation_runs": []
+      }
+    ],
+    "root_cause_hints": [
+      {
+        "hint": "Function processed alert",
+        "confidence": 0.3
+      }
+    ],
+    "remediation_suggestions": [
+      {
+        "action": "restart-service",
+        "automatic": true
+      }
+    ],
+    "status": "open",
+    "remediation_runs": []
+  },
+  {
+    "id": "INC-20251110-050916",
+    "created_at": "2025-11-10T05:09:16.657570+00:00",
+    "severity": "P3",
+    "services_affected": [
+      "unknown"
+    ],
+    "summary": "Alert from Service Bus",
+    "correlation_ids": [],
+    "correlated_logs": [
+      {
+        "id": "INC-20251110-050913-d58d90",
+        "created_at": "2025-11-10T05:09:13.385896+00:00",
+        "severity": "P3",
+        "services_affected": [
+          "orders-api"
+        ],
+        "summary": "CPU threshold exceeded on node",
+        "correlation_ids": [
+          "0c61a807-f034-4a0b-ae5c-c0b4533de193"
+        ],
+        "correlated_logs": [
+          {
+            "timestamp": "2025-11-10T05:09:13.385896+00:00",
+            "service": "orders-api",
+            "message": "CPU threshold exceeded on node",
+            "region": "eastus2",
+            "latency_ms": null,
+            "tags": {}
+          }
+        ],
+        "root_cause_hints": [
+          {
+            "hint": "High CPU on dependent service",
+            "confidence": 0.6
+          }
+        ],
+        "remediation_suggestions": [
+          {
+            "action": "scale-out-service",
+            "automatic": true
+          }
+        ],
+        "status": "open",
+        "remediation_runs": []
+      }
+    ],
+    "root_cause_hints": [
+      {
+        "hint": "Function processed alert",
+        "confidence": 0.3
+      }
+    ],
+    "remediation_suggestions": [
+      {
+        "action": "restart-service",
+        "automatic": true
+      }
+    ],
+    "status": "open",
+    "remediation_runs": []
+  },
+  {
+    "id": "INC-20251110-050920",
+    "created_at": "2025-11-10T05:09:20.965049+00:00",
+    "severity": "P3",
+    "services_affected": [
+      "unknown"
+    ],
+    "summary": "Alert from Service Bus",
+    "correlation_ids": [],
+    "correlated_logs": [
+      {
+        "id": "INC-20251110-050917-38ffff",
+        "created_at": "2025-11-10T05:09:17.742455+00:00",
+        "severity": "P3",
+        "services_affected": [
+          "orders-api"
+        ],
+        "summary": "CPU threshold exceeded on node",
+        "correlation_ids": [
+          "72558299-e8d9-46b9-bbc7-fdac2a4d918a"
+        ],
+        "correlated_logs": [
+          {
+            "timestamp": "2025-11-10T05:09:17.742455+00:00",
+            "service": "orders-api",
+            "message": "CPU threshold exceeded on node",
+            "region": "eastus2",
+            "latency_ms": null,
+            "tags": {}
+          }
+        ],
+        "root_cause_hints": [
+          {
+            "hint": "High CPU on dependent service",
+            "confidence": 0.6
+          }
+        ],
+        "remediation_suggestions": [
+          {
+            "action": "scale-out-service",
+            "automatic": true
+          }
+        ],
+        "status": "open",
+        "remediation_runs": []
+      }
+    ],
+    "root_cause_hints": [
+      {
+        "hint": "Function processed alert",
+        "confidence": 0.3
+      }
+    ],
+    "remediation_suggestions": [
+      {
+        "action": "restart-service",
+        "automatic": true
+      }
+    ],
+    "status": "open",
+    "remediation_runs": []
+  },
+  {
+    "id": "INC-20251110-050925",
+    "created_at": "2025-11-10T05:09:25.332293+00:00",
+    "severity": "P3",
+    "services_affected": [
+      "unknown"
+    ],
+    "summary": "Alert from Service Bus",
+    "correlation_ids": [],
+    "correlated_logs": [
+      {
+        "id": "INC-20251110-050922-0492b5",
+        "created_at": "2025-11-10T05:09:22.096599+00:00",
+        "severity": "P3",
+        "services_affected": [
+          "orders-api"
+        ],
+        "summary": "CPU threshold exceeded on node",
+        "correlation_ids": [
+          "27f322d8-818c-49f9-b1f6-7d6150374d6f"
+        ],
+        "correlated_logs": [
+          {
+            "timestamp": "2025-11-10T05:09:22.096599+00:00",
+            "service": "orders-api",
+            "message": "CPU threshold exceeded on node",
+            "region": "eastus2",
+            "latency_ms": null,
+            "tags": {}
+          }
+        ],
+        "root_cause_hints": [
+          {
+            "hint": "High CPU on dependent service",
+            "confidence": 0.6
+          }
+        ],
+        "remediation_suggestions": [
+          {
+            "action": "scale-out-service",
+            "automatic": true
+          }
+        ],
+        "status": "open",
+        "remediation_runs": []
+      }
+    ],
+    "root_cause_hints": [
+      {
+        "hint": "Function processed alert",
+        "confidence": 0.3
+      }
+    ],
+    "remediation_suggestions": [
+      {
+        "action": "restart-service",
+        "automatic": true
+      }
+    ],
+    "status": "open",
+    "remediation_runs": []
+  },
+  {
+    "id": "INC-20251110-051905",
+    "created_at": "2025-11-10T05:19:05.215714+00:00",
+    "severity": "P2",
+    "services_affected": [
+      "unknown"
+    ],
+    "summary": "Alert from Service Bus",
+    "correlation_ids": [],
+    "correlated_logs": [
+      {
+        "id": "INC-20251110-051900-0445df",
+        "created_at": "2025-11-10T05:19:00.412525+00:00",
+        "severity": "P2",
+        "services_affected": [
+          "auth-service"
+        ],
+        "summary": "Authentication token validation failed",
+        "correlation_ids": [
+          "767f6b69-103b-402a-b949-c1a6c83b89aa"
+        ],
+        "correlated_logs": [
+          {
+            "timestamp": "2025-11-10T05:19:00.412525+00:00",
+            "service": "auth-service",
+            "message": "Authentication token validation failed",
+            "region": "westus",
+            "latency_ms": null,
+            "tags": {}
+          }
+        ],
+        "root_cause_hints": [
+          {
+            "hint": "Auth token validation failures",
+            "confidence": 0.55
+          }
+        ],
+        "remediation_suggestions": [
+          {
+            "action": "rotate-client-secrets",
+            "automatic": false
+          }
+        ],
+        "status": "open",
+        "remediation_runs": []
+      }
+    ],
+    "root_cause_hints": [
+      {
+        "hint": "Function processed alert",
+        "confidence": 0.3
+      }
+    ],
+    "remediation_suggestions": [
+      {
+        "action": "restart-service",
+        "automatic": true
+      }
+    ],
+    "status": "open",
+    "remediation_runs": []
+  },
+  {
+    "id": "INC-20251110-051910",
+    "created_at": "2025-11-10T05:19:10.734200+00:00",
+    "severity": "P3",
+    "services_affected": [
+      "unknown"
+    ],
+    "summary": "Alert from Service Bus",
+    "correlation_ids": [],
+    "correlated_logs": [
+      {
+        "id": "INC-20251110-051905-598533",
+        "created_at": "2025-11-10T05:19:05.759567+00:00",
+        "severity": "P3",
+        "services_affected": [
+          "orders-api"
+        ],
+        "summary": "CPU threshold exceeded on node",
+        "correlation_ids": [
+          "a475c402-59c9-4652-a3cd-043bec5f7b80"
+        ],
+        "correlated_logs": [
+          {
+            "timestamp": "2025-11-10T05:19:05.759567+00:00",
+            "service": "orders-api",
+            "message": "CPU threshold exceeded on node",
+            "region": "eastus2",
+            "latency_ms": null,
+            "tags": {}
+          }
+        ],
+        "root_cause_hints": [
+          {
+            "hint": "High CPU on dependent service",
+            "confidence": 0.6
+          }
+        ],
+        "remediation_suggestions": [
+          {
+            "action": "scale-out-service",
+            "automatic": true
+          }
+        ],
+        "status": "open",
+        "remediation_runs": []
+      }
+    ],
+    "root_cause_hints": [
+      {
+        "hint": "Function processed alert",
+        "confidence": 0.3
+      }
+    ],
+    "remediation_suggestions": [
+      {
+        "action": "restart-service",
+        "automatic": true
+      }
+    ],
+    "status": "open",
+    "remediation_runs": []
+  },
+  {
+    "id": "INC-20251110-051915",
+    "created_at": "2025-11-10T05:19:15.022005+00:00",
+    "severity": "P2",
+    "services_affected": [
+      "unknown"
+    ],
+    "summary": "Alert from Service Bus",
+    "correlation_ids": [],
+    "correlated_logs": [
+      {
+        "id": "INC-20251110-051910-23adea",
+        "created_at": "2025-11-10T05:19:10.970646+00:00",
+        "severity": "P2",
+        "services_affected": [
+          "auth-service"
+        ],
+        "summary": "Authentication token validation failed",
+        "correlation_ids": [
+          "5c6dc6c3-43cc-408c-83ca-3dfa76f3ac7a"
+        ],
+        "correlated_logs": [
+          {
+            "timestamp": "2025-11-10T05:19:10.970646+00:00",
+            "service": "auth-service",
+            "message": "Authentication token validation failed",
+            "region": "westus",
+            "latency_ms": null,
+            "tags": {}
+          }
+        ],
+        "root_cause_hints": [
+          {
+            "hint": "Auth token validation failures",
+            "confidence": 0.55
+          }
+        ],
+        "remediation_suggestions": [
+          {
+            "action": "rotate-client-secrets",
+            "automatic": false
+          }
+        ],
+        "status": "open",
+        "remediation_runs": []
+      }
+    ],
+    "root_cause_hints": [
+      {
+        "hint": "Function processed alert",
+        "confidence": 0.3
+      }
+    ],
+    "remediation_suggestions": [
+      {
+        "action": "restart-service",
+        "automatic": true
+      }
+    ],
+    "status": "open",
+    "remediation_runs": []
+  },
+  {
+    "id": "INC-20251110-051923",
+    "created_at": "2025-11-10T05:19:23.043340+00:00",
+    "severity": "P3",
+    "services_affected": [
+      "unknown"
+    ],
+    "summary": "Alert from Service Bus",
+    "correlation_ids": [],
+    "correlated_logs": [
+      {
+        "id": "INC-20251110-051919-99c6b1",
+        "created_at": "2025-11-10T05:19:19.143170+00:00",
+        "severity": "P3",
+        "services_affected": [
+          "orders-api"
+        ],
+        "summary": "CPU threshold exceeded on node",
+        "correlation_ids": [
+          "298ad1ab-562a-4074-99b1-04494a595b76"
+        ],
+        "correlated_logs": [
+          {
+            "timestamp": "2025-11-10T05:19:19.143170+00:00",
+            "service": "orders-api",
+            "message": "CPU threshold exceeded on node",
+            "region": "eastus2",
+            "latency_ms": null,
+            "tags": {}
+          }
+        ],
+        "root_cause_hints": [
+          {
+            "hint": "High CPU on dependent service",
+            "confidence": 0.6
+          }
+        ],
+        "remediation_suggestions": [
+          {
+            "action": "scale-out-service",
+            "automatic": true
+          }
+        ],
+        "status": "open",
+        "remediation_runs": []
+      }
+    ],
+    "root_cause_hints": [
+      {
+        "hint": "Function processed alert",
+        "confidence": 0.3
+      }
+    ],
+    "remediation_suggestions": [
+      {
+        "action": "restart-service",
+        "automatic": true
+      }
+    ],
+    "status": "open",
+    "remediation_runs": []
+  },
+  {
+    "id": "INC-20251110-051928",
+    "created_at": "2025-11-10T05:19:28.735640+00:00",
+    "severity": "P1",
+    "services_affected": [
+      "unknown"
+    ],
+    "summary": "Alert from Service Bus",
+    "correlation_ids": [],
+    "correlated_logs": [
+      {
+        "id": "INC-20251110-051923-29f8fa",
+        "created_at": "2025-11-10T05:19:23.982202+00:00",
+        "severity": "P1",
+        "services_affected": [
+          "payments-api"
+        ],
+        "summary": "Database timeout executing query SELECT ...",
+        "correlation_ids": [
+          "16163783-72a7-4aba-9a8c-95d63caf697b"
+        ],
+        "correlated_logs": [
+          {
+            "timestamp": "2025-11-10T05:19:23.982202+00:00",
+            "service": "payments-api",
+            "message": "Database timeout executing query SELECT ...",
+            "region": "eastus",
+            "latency_ms": null,
+            "tags": {}
+          }
+        ],
+        "root_cause_hints": [
+          {
+            "hint": "Probable DB/network timeout",
+            "confidence": 0.7
+          }
+        ],
+        "remediation_suggestions": [
+          {
+            "action": "scale-db-readreplica",
+            "automatic": false
+          },
+          {
+            "action": "increase-connection-pool",
+            "automatic": false
+          }
+        ],
+        "status": "open",
+        "remediation_runs": []
+      }
+    ],
+    "root_cause_hints": [
+      {
+        "hint": "Function processed alert",
+        "confidence": 0.3
+      }
+    ],
+    "remediation_suggestions": [
+      {
+        "action": "restart-service",
+        "automatic": true
+      }
+    ],
+    "status": "open",
+    "remediation_runs": []
+  },
+  {
+    "id": "INC-20251110-051934",
+    "created_at": "2025-11-10T05:19:34.784232+00:00",
+    "severity": "P2",
+    "services_affected": [
+      "unknown"
+    ],
+    "summary": "Alert from Service Bus",
+    "correlation_ids": [],
+    "correlated_logs": [
+      {
+        "id": "INC-20251110-051929-da02e4",
+        "created_at": "2025-11-10T05:19:29.646077+00:00",
+        "severity": "P2",
+        "services_affected": [
+          "auth-service"
+        ],
+        "summary": "Authentication token validation failed",
+        "correlation_ids": [
+          "b865fad3-f81f-4d82-9248-ada1fcf611c7"
+        ],
+        "correlated_logs": [
+          {
+            "timestamp": "2025-11-10T05:19:29.646077+00:00",
+            "service": "auth-service",
+            "message": "Authentication token validation failed",
+            "region": "westus",
+            "latency_ms": null,
+            "tags": {}
+          }
+        ],
+        "root_cause_hints": [
+          {
+            "hint": "Auth token validation failures",
+            "confidence": 0.55
+          }
+        ],
+        "remediation_suggestions": [
+          {
+            "action": "rotate-client-secrets",
+            "automatic": false
+          }
+        ],
+        "status": "open",
+        "remediation_runs": []
+      }
+    ],
+    "root_cause_hints": [
+      {
+        "hint": "Function processed alert",
+        "confidence": 0.3
+      }
+    ],
+    "remediation_suggestions": [
+      {
+        "action": "restart-service",
+        "automatic": true
+      }
+    ],
+    "status": "open",
+    "remediation_runs": []
+  }
+]
